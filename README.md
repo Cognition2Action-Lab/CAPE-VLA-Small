@@ -10,7 +10,7 @@ Institute of Artificial Intelligence and Robotics, Xi’an Jiaotong University<b
 
 CAPE-VLA trains continuous-action robot policies to handle disturbances in observations, actions, and the environment. **Structured Robust Curriculum Training (SRCT)** introduces single and combined perturbations after the policy has learned from clean demonstrations. Training ends with a recovery phase dominated by clean data. **Action-Chunk Maximum Correntropy Criterion (AC-MCC)** limits how strongly large action errors influence each update. The inference architecture stays the same.
 
-[![CAPE-VLA training pipeline showing the curriculum and action-chunk objective](docs/assets/img/fig2.png)](https://cognition2action-lab.github.io/CAPE-VLA/#method)
+[![CAPE-VLA training pipeline showing the curriculum and action-chunk objective](website/assets/img/fig2.png)](https://cognition2action-lab.github.io/CAPE-VLA/#method)
 
 ## Choose an implementation
 
