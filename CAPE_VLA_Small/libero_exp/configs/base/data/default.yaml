@@ -1,0 +1,72 @@
+# benchmark related
+benchmark_envs: ["libero_spatial", "libero_object", "libero_goal", "libero_90", "libero_10", "libero_100"]
+env_name: "libero_spatial"
+root_dir: ${oc.env:LIBERO_DATA_ROOT,./datasets}
+
+task_order_index: 0                 # if 0, demo list is [demo_0, demo_1, ...]
+train_ratio: 0.9                    # use xx% as trainset
+
+imbalance : false
+train_ratio1: 0.2                   # for imbalance training, ratio for first half classes
+train_ratio2: 0.8                   # for imbalance training, ratio for second half classes
+
+noise: false                        # whether to add noise to proprioception data
+category: degradation
+ptype: noise
+variant: sAp
+
+# SCRT stochastic perturbation training. "fixed" keeps the legacy noise fields
+# above; "single" samples one modality; "compositional" samples two or three.
+stochastic_noise_mode: fixed
+stochastic_visual_noise_types: null
+stochastic_action_noise_types: null
+stochastic_environment_noise_types: null
+stochastic_noise_severities: [low]
+stochastic_clean_probability: 0.0
+stochastic_tri_modal_probability: 0.0
+stochastic_visual_modality_weight: 1.0
+stochastic_action_modality_weight: 1.0
+stochastic_environment_modality_weight: 1.0
+stochastic_default_severity: low
+
+enable_action_noise: false
+action_noise_type: null
+action_noise_severity: low
+# If true, SCRT action noise is applied to model outputs inside the loss while
+# keeping dataset action labels clean. This matches the structured SCRT protocol
+# used by the reference VLA-TMEE project. If false, keep the legacy label-noise
+# behavior.
+action_noise_apply_to_output: false
+enable_environment_noise: false
+environment_noise_type: null
+environment_noise_severity: low
+
+val_demo_num: 5
+
+data_modality:
+  - "image"
+  - "proprio"
+seq_len: 10
+frame_stack: 1
+use_eye_in_hand: true
+use_gripper: true
+use_joint: true
+use_ee: false
+obs:
+  modality:
+    rgb: ["agentview_rgb", "eye_in_hand_rgb"]
+    depth: []
+    low_dim: ["gripper_states", "joint_states"]
+img_size: 128
+
+# mapping from obs.modality keys to robosuite environment observation keys
+obs_key_mapping:
+  agentview_rgb: agentview_image
+  eye_in_hand_rgb: robot0_eye_in_hand_image
+  gripper_states: robot0_gripper_qpos
+  joint_states: robot0_joint_pos
+
+# language
+embedding_model_path: ${oc.env:TEXT_EMBEDDING_MODEL_PATH,./libero_exp/bert-base-cased}
+task_embedding_format: "bert"       # language tokenizer
+max_word_len: 25

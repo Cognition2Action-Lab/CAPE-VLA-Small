@@ -1,0 +1,25 @@
+# Generated files and local environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.env
+.env.*
+.cache/
+.wandb_api_key
+.hf_token
+wandb/
+outputs*/
+checkpoints/
+playground/
+/LIBERO/
+*.pt
+*.pth
+*.safetensors
+*.log
+*.npz
+.vscode/
+.idea/
+.DS_Store
