@@ -2,7 +2,7 @@
 
 **Correntropy-Based Progressive Robust Learning for Continuous-Action VLA Models**
 
-[Project website](https://cognition2action-lab.github.io/CAPE-VLA/) · [Interactive method](https://cognition2action-lab.github.io/CAPE-VLA/#method) · [Real-robot demos](https://cognition2action-lab.github.io/CAPE-VLA/#real-world) · [Citation](#citation)
+[Project website](https://cognition2action-lab.github.io/CAPE-VLA/)
 
 Dakai Wang\*, Shuanghao Bai\*, Lei Xing†, Haoran Zhang, Wanqi Zhou, Yicong He, Badong Chen<br>
 Institute of Artificial Intelligence and Robotics, Xi’an Jiaotong University<br>
@@ -34,16 +34,6 @@ After setup, run either example from the repository root. Each command enters it
 
 # Train a small Transformer on LIBERO-Spatial
 (cd CAPE_VLA_Small && bash scripts/all/libero/train/train_cape_vla.sh transformer libero_spatial)
-```
-
-## Explore the results
-
-In the [Kinova Gen3 experiments](https://cognition2action-lab.github.io/CAPE-VLA/#real-world), mean task success rose from **26.6% to 65.6%** over 192 trials per method. Select a task to play its video. The chart below the player switches between averages and a breakdown by perturbation.
-
-The [project website](docs/index.html) is a static site served from `main` → `/docs` on GitHub Pages. To preview it locally, run the following command from the repository root and open [localhost:8000](http://127.0.0.1:8000/). The preview only requires Python 3.
-
-```bash
-python -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```
 
 ## Citation
