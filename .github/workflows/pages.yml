@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'websites/**'
+      - 'websites/CAPE-VLA/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -33,7 +33,7 @@ jobs:
       - name: Upload website artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: websites
+          path: websites/CAPE-VLA
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
