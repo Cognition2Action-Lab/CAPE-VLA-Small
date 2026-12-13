@@ -2,7 +2,7 @@
 
 **Correntropy-Based Progressive Robust Learning for Continuous-Action VLA Models**
 
-[Project website](https://cognition2action-lab.github.io/CAPE-VLA/) · [Website collection](websites/)
+[Project website](https://cognition2action-lab.github.io/CAPE-VLA/)
 
 Dakai Wang\*, Shuanghao Bai\*, Lei Xing†, Haoran Zhang, Wanqi Zhou, Yicong He, Badong Chen<br>
 Institute of Artificial Intelligence and Robotics, Xi’an Jiaotong University<br>
@@ -10,7 +10,7 @@ Institute of Artificial Intelligence and Robotics, Xi’an Jiaotong University<b
 
 CAPE-VLA trains continuous-action robot policies to handle disturbances in observations, actions, and the environment. **Structured Robust Curriculum Training (SRCT)** introduces single and combined perturbations after the policy has learned from clean demonstrations. Training ends with a recovery phase dominated by clean data. **Action-Chunk Maximum Correntropy Criterion (AC-MCC)** limits how strongly large action errors influence each update. The inference architecture stays the same.
 
-[![CAPE-VLA training pipeline showing the curriculum and action-chunk objective](websites/CAPE-VLA/assets/img/fig2.png)](https://cognition2action-lab.github.io/CAPE-VLA/#method)
+[![CAPE-VLA training pipeline showing the curriculum and action-chunk objective](https://cognition2action-lab.github.io/CAPE-VLA/assets/img/fig2.png)](https://cognition2action-lab.github.io/CAPE-VLA/#method)
 
 ## Choose an implementation
 
@@ -50,3 +50,12 @@ After setup, run either example from the repository root. Each command enters it
 ## Acknowledgements
 
 The implementation builds on prior work from VLA-TMEE, starVLA, and CronusVLA. Please consult the component README files for their detailed references and licenses.
+
+The project website is maintained in the organization website repository:
+
+<https://github.com/Cognition2Action-Lab/Cognition2Action-Lab.github.io/tree/main/CAPE-VLA>
+
+The project website is maintained in the organization website repository.
+
+<https://github.com/Cognition2Action-Lab/Cognition2Action-Lab.github.io/tree/main/CAPE-VLA>
+
