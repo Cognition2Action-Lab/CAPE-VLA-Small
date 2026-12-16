@@ -17,7 +17,7 @@ CAPE-VLA trains continuous-action robot policies to handle disturbances in obser
 | Implementation | Models | Guides |
 | --- | --- | --- |
 | [CAPE-VLA](CAPE-VLA/README.md) | Qwen-π₀ with Qwen3-VL-2B-Instruct | [Install](CAPE-VLA/documents/INSTALL.md) · [Data](CAPE-VLA/documents/DOWNLOAD_DATASET.md) · [Backbone](CAPE-VLA/documents/DOWNLOAD_MODEL.md) · [Train and evaluate](CAPE-VLA/documents/USAGE.md) |
-| [CAPE-VLA Small](CAPE_VLA_Small/README.md) | Transformer, RNN, and diffusion policies | [Install](CAPE_VLA_Small/documents/INSTALL.md) · [Data](CAPE_VLA_Small/documents/DOWNLOAD_DATASET.md) · [Language model](CAPE_VLA_Small/documents/DOWNLOAD_MODEL.md) · [Train and evaluate](CAPE_VLA_Small/documents/USAGE.md) |
+| [CAPE-VLA-Small](CAPE-VLA-Small/README.md) | Transformer, RNN, and diffusion policies | [Install](CAPE-VLA-Small/documents/INSTALL.md) · [Data](CAPE-VLA-Small/documents/DOWNLOAD_DATASET.md) · [Language model](CAPE-VLA-Small/documents/DOWNLOAD_MODEL.md) · [Train and evaluate](CAPE-VLA-Small/documents/USAGE.md) |
 
 Clone the repository once. Follow the setup guide for your selected implementation and run its commands from that subdirectory.
 
@@ -33,7 +33,7 @@ After setup, run either example from the repository root. Each command enters it
 (cd CAPE-VLA && bash scripts/all/libero/train/train_libero_mcc.sh pi libero_all)
 
 # Train a small Transformer on LIBERO-Spatial
-(cd CAPE_VLA_Small && bash scripts/all/libero/train/train_cape_vla.sh transformer libero_spatial)
+(cd CAPE-VLA-Small && bash scripts/all/libero/train/train_cape_vla.sh transformer libero_spatial)
 ```
 
 ## Citation

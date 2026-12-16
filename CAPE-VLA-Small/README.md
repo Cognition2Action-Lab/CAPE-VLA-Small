@@ -1,6 +1,6 @@
-# CAPE-VLA Small-Model Experiments
+# CAPE-VLA-Small
 
-This repository contains LIBERO training and evaluation code for small VLA policies using MCC and Structured Robust Curriculum Training (SRCT).
+This directory contains LIBERO training and evaluation code for small VLA policies using MCC and Structured Robust Curriculum Training (SRCT).
 
 ## Installation
 
